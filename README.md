@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Olá! Eu sou o Felipe Dobão 👋
+# Olá! Eu sou o Felipe Dobao 👋
 
 ### 💻 Estudante de Sistemas de Informação | Desenvolvedor em formação
 
@@ -55,8 +55,11 @@ Atualmente, estou estudando e desenvolvendo projetos utilizando:
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=FelipeCavalloDobao&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeCavalloDobao&layout=compact&theme=tokyonight"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=FelipeCavalloDobao&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeCavalloDobao&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+
 </div>
 
 ---
