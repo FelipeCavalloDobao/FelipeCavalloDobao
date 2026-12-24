@@ -68,6 +68,8 @@ Atualmente, estou estudando e desenvolvendo projetos utilizando:
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FelipeCavalloDobao)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-cavallo-dobao/)
+
 **Sempre aprendendo, desenvolvendo e evoluindo!** 🚀
 
 
